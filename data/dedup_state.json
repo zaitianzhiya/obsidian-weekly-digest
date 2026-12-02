@@ -2,7 +2,7 @@
   "events": {
     "evt:a2def8b6ac4d": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W43",
+      "last_seen_week": "2026-W49",
       "title": "Obsidian Energy Ltd. (OBE)"
     },
     "evt:deb5c5794853": {
@@ -32,7 +32,7 @@
     },
     "evt:f5ce9afd5246": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W48",
+      "last_seen_week": "2026-W49",
       "title": "机构调研周跟踪：中秋节假日影响，机构关注度环比回落"
     },
     "evt:536619369899": {
@@ -369,6 +369,31 @@
       "first_seen_week": "2026-W48",
       "last_seen_week": "2026-W48",
       "title": "New Apple products coming in 2027: What’s next?"
+    },
+    "evt:19f4d4081bf5": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Obsidian's new Android widgets finally made it my Google Keep replacement"
+    },
+    "evt:0716b631d598": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Obsidian adds official AI agent connectors but keeps its app AI-free"
+    },
+    "evt:543da0e440bd": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Ryder System, Inc. (R)"
+    },
+    "evt:b99f334fc190": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "GitHub Trending Dec 2 TOP 10 | Today's Featured Tools with Hayamimi"
+    },
+    "evt:d0bb2bee7946": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "About New York Times Games"
     }
   }
 }
