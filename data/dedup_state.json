@@ -32,7 +32,7 @@
     },
     "evt:f5ce9afd5246": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W49",
+      "last_seen_week": "2026-W50",
       "title": "机构调研周跟踪：中秋节假日影响，机构关注度环比回落"
     },
     "evt:536619369899": {
@@ -394,6 +394,71 @@
       "first_seen_week": "2026-W49",
       "last_seen_week": "2026-W49",
       "title": "About New York Times Games"
+    },
+    "evt:ce2001aead50": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "I tried the oddest Obsidian plug-in I could find -- here's what I did with it"
+    },
+    "evt:9158cf02994b": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Crew changelog"
+    },
+    "evt:03763194a737": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Fallout's Obsidian Comeback Hinges on One New Vegas Feature Bethesda's Games Left Behind"
+    },
+    "evt:45f30d7ba17b": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "DeepSeek Harness Plugins"
+    },
+    "evt:931670e91ba4": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Obsidian TTRPG Community"
+    },
+    "evt:c62f7fa6cabb": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "iOS、Android、PC 近期值得下载的 10 个 App"
+    },
+    "evt:5903e7eaacc7": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "iPhone、iPad 究竟要不要买「苹果保险」：AppleCare+ 详解"
+    },
+    "evt:a143a41566fe": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "一件冲锋衣5000元，中国人追着买，始祖鸟是怎么做到的？"
+    },
+    "evt:4018b6d73213": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "我们最近又买了 9 个 200 元以内的「新玩意」"
+    },
+    "evt:0de9bee265c1": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins"
+    },
+    "evt:c1d424f8a8c6": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "OpenBoard A Fast, Open-Source Alternative to Jira for Project Mangement"
+    },
+    "evt:fcfb0937dcf6": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "OpenAI, Microsoft, Nvidia und Notion wollen Wissen zwischen KI-Agenten tragbar machen"
+    },
+    "evt:2c427ae3feae": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "How to Integrate Claude Code with Obsidian | 3 Real-World Points Where I Got Stuck with MCP Connection"
     }
   }
 }
