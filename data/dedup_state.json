@@ -32,12 +32,12 @@
     },
     "evt:f5ce9afd5246": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W50",
+      "last_seen_week": "2026-W51",
       "title": "机构调研周跟踪：中秋节假日影响，机构关注度环比回落"
     },
     "evt:536619369899": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W40",
+      "last_seen_week": "2026-W51",
       "title": "Ryder System Inc."
     },
     "evt:440630328504": {
@@ -197,7 +197,7 @@
     },
     "evt:609053c02274": {
       "first_seen_week": "2026-W43",
-      "last_seen_week": "2026-W43",
+      "last_seen_week": "2026-W51",
       "title": "Microsoft Corporation (MSFT) Options Chain - Yahoo Finance"
     },
     "evt:84854554cf92": {
@@ -402,7 +402,7 @@
     },
     "evt:9158cf02994b": {
       "first_seen_week": "2026-W50",
-      "last_seen_week": "2026-W50",
+      "last_seen_week": "2026-W51",
       "title": "Crew changelog"
     },
     "evt:03763194a737": {
@@ -417,7 +417,7 @@
     },
     "evt:931670e91ba4": {
       "first_seen_week": "2026-W50",
-      "last_seen_week": "2026-W50",
+      "last_seen_week": "2026-W51",
       "title": "Obsidian TTRPG Community"
     },
     "evt:c62f7fa6cabb": {
@@ -459,6 +459,71 @@
       "first_seen_week": "2026-W50",
       "last_seen_week": "2026-W50",
       "title": "How to Integrate Claude Code with Obsidian | 3 Real-World Points Where I Got Stuck with MCP Connection"
+    },
+    "evt:fbb0962af2bb": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "I made a separate Obsidian vault for every app I used to pay for, and each one does the job better than the apps did"
+    },
+    "evt:e8eee6d4106c": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "I let Claude Code, Codex, and Antigravity reorganize my messy Obsidian vault from scratch, and only one made it make sense"
+    },
+    "evt:ab1055417113": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Dallas Mavericks Scores, Stats and Highlights - ESPN"
+    },
+    "evt:c851e6acfd1f": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Houston Rockets Scores, Stats and Highlights - ESPN"
+    },
+    "evt:47957843a9a1": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Minnesota Timberwolves Scores, Stats and Highlights - ESPN"
+    },
+    "evt:fcb13e5f7dd3": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全"
+    },
+    "evt:82cee2527a5f": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "A small local model with access to your notes beats a frontier model without them"
+    },
+    "evt:147cbe002dff": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "MicrosoftのCopilot部門トップが語るAIエージェントの未来、Officeは置き換わらずAPIやUIが進化へ"
+    },
+    "evt:3bc01457309b": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "All the latest updates on AI data centers"
+    },
+    "evt:c644579eb814": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "The Best AI Search Engines for 2027"
+    },
+    "evt:e40646fab4da": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Microsoft Corporation (MSFT)"
+    },
+    "evt:7ece24a4f0d9": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Alphabet Inc. (GOOG)"
+    },
+    "evt:0c70ac866cad": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Apple Deals"
     }
   }
 }
