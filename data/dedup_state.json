@@ -37,7 +37,7 @@
     },
     "evt:536619369899": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W51",
+      "last_seen_week": "2026-W52",
       "title": "Ryder System Inc."
     },
     "evt:440630328504": {
@@ -402,7 +402,7 @@
     },
     "evt:9158cf02994b": {
       "first_seen_week": "2026-W50",
-      "last_seen_week": "2026-W51",
+      "last_seen_week": "2026-W52",
       "title": "Crew changelog"
     },
     "evt:03763194a737": {
@@ -524,6 +524,26 @@
       "first_seen_week": "2026-W51",
       "last_seen_week": "2026-W51",
       "title": "Apple Deals"
+    },
+    "evt:2e5eda8c7388": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Qwen4 27B / Flash / Air Forecast"
+    },
+    "evt:594cfa29ca21": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "重磅报告：2024年最值得投资的九大方向"
+    },
+    "evt:0caa8fe324db": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "明年你买不到 iPhone 18，因为苹果希望你加钱买更贵的"
+    },
+    "evt:f039d9f6291c": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Windows 11 全解读，发布两年半后的今天，它值得升级"
     }
   }
 }
