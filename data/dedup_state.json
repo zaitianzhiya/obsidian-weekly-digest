@@ -2,7 +2,7 @@
   "events": {
     "evt:a2def8b6ac4d": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W49",
+      "last_seen_week": "2026-W53",
       "title": "Obsidian Energy Ltd. (OBE)"
     },
     "evt:deb5c5794853": {
@@ -77,7 +77,7 @@
     },
     "evt:b961b6a80689": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W40",
+      "last_seen_week": "2026-W53",
       "title": "Product Liability"
     },
     "evt:437a16ce3d9d": {
@@ -402,7 +402,7 @@
     },
     "evt:9158cf02994b": {
       "first_seen_week": "2026-W50",
-      "last_seen_week": "2026-W52",
+      "last_seen_week": "2026-W53",
       "title": "Crew changelog"
     },
     "evt:03763194a737": {
@@ -544,6 +544,46 @@
       "first_seen_week": "2026-W52",
       "last_seen_week": "2026-W52",
       "title": "Windows 11 全解读，发布两年半后的今天，它值得升级"
+    },
+    "evt:0de49d63abee": {
+      "first_seen_week": "2026-W53",
+      "last_seen_week": "2026-W53",
+      "title": "obsidian-windows"
+    },
+    "evt:2dd2cfb72239": {
+      "first_seen_week": "2026-W53",
+      "last_seen_week": "2026-W53",
+      "title": "Boston Celtics Scores, Stats and Highlights - ESPN"
+    },
+    "evt:0648ecdeb2f8": {
+      "first_seen_week": "2026-W53",
+      "last_seen_week": "2026-W53",
+      "title": "少数派的未来猜想 | 小望科技李彬夷：寒冬中，企业服务还将扩量增长"
+    },
+    "evt:b409279e87a9": {
+      "first_seen_week": "2026-W53",
+      "last_seen_week": "2026-W53",
+      "title": "个人养老保险产品，究竟值不值得买？"
+    },
+    "evt:46b98d70fa1c": {
+      "first_seen_week": "2026-W53",
+      "last_seen_week": "2026-W53",
+      "title": "This free plugin makes Obsidian on your phone feel like a native notes app"
+    },
+    "evt:5f93472ccb36": {
+      "first_seen_week": "2026-W53",
+      "last_seen_week": "2026-W53",
+      "title": "PS4 mods unlock 120Hz output, 4X frame generation, and Discord voice chat, pushing Red Dead Redemption 2 to 110 FPS"
+    },
+    "evt:418ce2000c2a": {
+      "first_seen_week": "2026-W53",
+      "last_seen_week": "2026-W53",
+      "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応"
+    },
+    "evt:57213dedd57f": {
+      "first_seen_week": "2026-W53",
+      "last_seen_week": "2026-W53",
+      "title": "Honor 400 Smart 256 GB Velvet Black"
     }
   }
 }
